@@ -1,73 +1,157 @@
-# React + TypeScript + Vite
+<p align="center">
+  <h1 align="center">🧠 MUSFIQURE RAHMAN – Infinity Scientific Calculator</h1>
+  <p align="center">Engineering the Future of Calculation</p>
+</p>
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+<p align="center">
+  <img src="https://img.shields.io/badge/React-18-blue?logo=react" />
+  <img src="https://img.shields.io/badge/TypeScript-Ready-blue?logo=typescript" />
+  <img src="https://img.shields.io/badge/Vite-Fast-purple?logo=vite" />
+  <img src="https://img.shields.io/badge/Modes-4-success" />
+  <img src="https://img.shields.io/badge/UI-Futuristic-important" />
+</p>
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Overview
 
-## React Compiler
+**Infinity Scientific Calculator** is a master-level, futuristic, multi-mode calculator application built using **React + TypeScript + Vite**.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Designed with performance, scalability, and modern UI/UX principles in mind, this calculator goes far beyond traditional scientific calculators.
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🔥 Core Modes
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### 🔢 Standard Mode
+- Basic arithmetic
+- Memory functions (M+, M-, MR, MC)
+- History panel
+- Percentage & Power functions
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### 🔬 Scientific Mode
+- Trigonometric functions (sin, cos, tan)
+- Inverse trig functions
+- Degree / Radian toggle
+- log, ln, e^x
+- Factorial
+- π & e constants
+- Integration & Differentiation
+- Quadratic equation solver
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### 💻 Programmer Mode
+- Binary / Octal / Decimal / Hex conversion
+- Bitwise operations
+- Shift operators
+- ASCII converter
+- Real-time base sync
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+### 📊 Statistics Mode
+- Mean, Median, Mode
+- Variance
+- Standard deviation
+- Dynamic dataset handling
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## 🎨 UI & Experience
+
+- Futuristic Cyber Theme
+- Glassmorphism design
+- Smooth animations
+- Dark / Light / Neon themes
+- Responsive layout
+- Keyboard support
+- Voice input
+- Graph plotting (f(x))
+- Smart validation & error handling
+- LocalStorage history
+
+---
+
+## 🛠 Tech Stack
+
+- ⚛ React 18
+- 🟦 TypeScript
+- ⚡ Vite
+- 🎨 CSS3 (Animations + Modern UI)
+- 🧹 ESLint
+
+---
+
+## ⚡ Development Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/infinity-scientific-calculator.git
+cd infinity-scientific-calculator
+Install dependencies:
+
+npm install
+Start development server:
+
+npm run dev
+Build for production:
+
+npm run build
+Preview production build:
+
+npm run preview
+🧠 React + Vite Configuration
+This project uses Vite for lightning-fast HMR and optimized builds.
+
+Two official plugins supported:
+
+@vitejs/plugin-react (Babel based Fast Refresh)
+
+@vitejs/plugin-react-swc (SWC based Fast Refresh)
+
+React Compiler is intentionally disabled for better dev/build performance.
+It can be enabled manually if required.
+
+🧹 ESLint Configuration
+Type-aware linting is enabled for production-grade quality.
+
+Includes:
+
+TypeScript strict checking
+
+React-specific lint rules
+
+React DOM lint rules
+
+Ensures:
+
+Code consistency
+
+Performance optimization
+
+Best practices compliance
+
+📂 Project Structure
+src/
+ ├── components/
+ ├── modes/
+ ├── utils/
+ ├── hooks/
+ ├── styles/
+ ├── App.tsx
+ └── main.tsx
+
+public/
+index.html
+vite.config.ts
+eslint.config.js
+tsconfig.json
+🌍 Live Demo
+Coming Soon...
+
+🧑‍💻 Author
+Musfiqure Rahman
+Full Stack Developer
+Engineering Intelligent Interfaces
+
+⭐ Support
+If you like this project, give it a ⭐ on GitHub.
+
