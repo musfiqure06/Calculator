@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --color-glass: rgba(255, 255, 255, 0.1);
+  --color-glass-border: rgba(255, 255, 255, 0.2);
+  --color-neon-blue: #00f3ff;
+  --color-neon-purple: #bc13fe;
+  --color-neon-pink: #ff0055;
+}
+
+@layer base {
+  body {
+    @apply bg-slate-950 text-white font-sans overflow-hidden selection:bg-neon-blue selection:text-black;
+  }
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply backdrop-blur-xl bg-white/5 border border-white/10 shadow-xl;
+  }
+  
+  .glass-button {
+    @apply backdrop-blur-md bg-white/5 border border-white/10 shadow-lg hover:bg-white/10 active:scale-95 transition-all duration-200;
+  }
+
+  .text-glow {
+    text-shadow: 0 0 10px currentColor;
+  }
+
+  .neon-border {
+    box-shadow: 0 0 5px theme('colors.neon-blue'), inset 0 0 5px theme('colors.neon-blue');
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.theme-cyber {
+  --bg-primary: #0a0a12;
+  --accent-primary: #00f3ff;
+  --accent-secondary: #bc13fe;
+}
+
+.theme-royal {
+  --bg-primary: #1a0b2e;
+  --accent-primary: #ffd700;
+  --accent-secondary: #9d4edd;
+}
+
+.theme-light {
+  --bg-primary: #f0f2f5;
+  --accent-primary: #2563eb;
+  --accent-secondary: #4f46e5;
+}
